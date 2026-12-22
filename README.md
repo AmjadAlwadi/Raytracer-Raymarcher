@@ -1,4 +1,4 @@
-# raytracer-raymarcher
+# Raytracer-Raymarcher
 A custom raytracer combined with a raymarcher to create cool scenes and infinite objects with depth of field implemented.<br>
 Currently only CPU support is implemented!
 
@@ -23,6 +23,3 @@ Currently only CPU support is implemented!
     <img src="examples/sun_2.png" alt="" />
     
 </div>
-
-
-
